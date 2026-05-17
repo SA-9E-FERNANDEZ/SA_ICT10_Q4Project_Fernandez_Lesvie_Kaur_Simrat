@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>10-Emerald Gallery</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONT -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+
+body{
+    background-image: url('bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* OVERLAY */
+
+body::before{
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(24, 17, 30, 0.45);
+    z-index: -1;
+}
+
+/* NAVBAR */
+
+nav.navbar{
+    background: rgba(33, 22, 43, 0.72);
+    backdrop-filter: blur(8px);
+
+    padding: 14px 24px;
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+nav .navbar-brand{
+    color: white !important;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+
+    letter-spacing: 1px;
+}
+
+/* NAV BUTTONS */
+
+nav .btn{
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.08);
+
+    color: white;
+
+    font-size: 0.95rem;
+    font-weight: 500;
+
+    padding: 10px 18px;
+
+    border-radius: 12px;
+
+    transition: 0.3s ease;
+}
+
+nav .btn:hover{
+    background: rgba(255,255,255,0.22);
+    color: white;
+
+    transform: translateY(-1px);
+}
+
+/* CONTAINER */
+
+.container-custom{
+    padding: 50px;
+}
+
+/* PAGE TITLE */
+
+.page-title{
+    text-align: center;
+
+    font-size: 3rem;
+    font-weight: 600;
+
+    color: white;
+
+    margin-bottom: 45px;
+
+    letter-spacing: 1px;
+}
+
+/* GRID */
+
+.gallery-grid{
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 28px;
+}
+
+/* CARDS */
+
+.card-custom{
+    background: rgba(39, 21, 57, 0.55);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+
+    transition: 0.3s ease;
+}
+
+.card-custom:hover{
+    transform: translateY(-4px);
+}
+
+/* IMAGES */
+
+.card-custom img{
+    width: 100%;
+    height: 240px;
+
+    object-fit: cover;
+}
+
+/* CARD BODY */
+
+.card-body-custom{
+    padding: 22px;
+}
+
+/* CARD TITLE */
+
+.card-title{
+    color: white;
+
+    font-size: 1.4rem;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+/* CARD TEXT */
+
+.card-text{
+    color: rgba(255,255,255,0.72);
+
+    font-size: 0.95rem;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top: 60px;
+
+    background: rgba(33, 22, 43, 0.72);
+
+    backdrop-filter: blur(8px);
+
+    border-top: 1px solid rgba(255,255,255,0.08);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 22px;
+
+    font-size: 0.95rem;
+    font-weight: 400;
+
+    letter-spacing: 0.3px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .container-custom{
+        padding: 30px;
+    }
+
+    .page-title{
+        font-size: 2.2rem;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg">
+
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="#">
+            10-Emerald Directory
+        </a>
+
+        <div class="d-flex">
+
+            <a href="index.html" class="btn me-2">
+                Student Introduction
+            </a>
+
+            <a href="attendance.html" class="btn">
+                Attendance Tracker
+            </a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<!-- CONTENT -->
+
+<div class="container-custom">
+
+    <h1 class="page-title">
+        Highlights of the Year
+    </h1>
+
+    <div class="gallery-grid">
+
+        <!-- CARD 1 -->
+
+        <div class="card-custom">
+
+            <img src="xmas.png">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    Christmas Party
+                </div>
+
+                <div class="card-text">
+                    12/18/2025
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="card-custom">
+
+            <img src="fair.jpg">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    Food Fair & Minimart
+                </div>
+
+                <div class="card-text">
+                    12/05/2025
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card-custom">
+
+            <img src="jco.jpg">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    Joint Camp Out
+                </div>
+
+                <div class="card-text">
+                    01/20-21/2026
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 4 -->
+
+        <div class="card-custom">
+
+            <img src="pc.jpg">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    Peace Congress
+                </div>
+
+                <div class="card-text">
+                    03/24/2026
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 5 -->
+
+        <div class="card-custom">
+
+            <img src="intrams.jpeg">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    Intramurals
+                </div>
+
+                <div class="card-text">
+                    03/24-26/2026
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CARD 6 -->
+
+        <div class="card-custom">
+
+            <img src="grad.png">
+
+            <div class="card-body-custom">
+
+                <div class="card-title">
+                    CAT Graduation
+                </div>
+
+                <div class="card-text">
+                    04/20/2026
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<div class="footer">
+    We all went inside the classroom as strangers, but we left as a family. Good luck to all of us. God bless. 8E-10E Family; 2023-2026. 
+</div>
+
+</body>
+</html>
